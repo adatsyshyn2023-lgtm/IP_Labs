@@ -53,6 +53,17 @@ body {
     line-height: 1.2;
 }
 
+.featured-card a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.featured-card a:hover,
+.featured-card a:focus-visible {
+    color: #29b6f6;
+}
+
 .section-title {
     margin: 15px 0 25px;
     color: #0076a8;
@@ -102,6 +113,17 @@ body {
     color: #0076a8;
     font-size: 1.1rem;
     font-weight: 700;
+}
+
+.text a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.text a:hover,
+.text a:focus-visible {
+    color: #29b6f6;
 }
 
 @media (max-width: 900px) {

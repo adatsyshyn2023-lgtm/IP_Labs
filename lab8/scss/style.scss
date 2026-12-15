@@ -3,6 +3,7 @@ $color-featured-background: #c3c3c3;
 $color-card-background: #e5e5e5;
 $color-featured-title: #292a7c;
 $color-blue: #0076a8;
+$color-hover-blue: #29b6f6;
 $color-gray: #757575;
 $color-light-gray: #f6f6f6;
 $color-white: #fff;
@@ -46,6 +47,17 @@ body {
         width: 100%;
         height: 100%;
         object-fit: cover;
+    }
+
+    a {
+        color: inherit;
+        text-decoration: none;
+        transition: color 0.25s ease;
+
+        &:hover,
+        &:focus-visible {
+            color: $color-hover-blue;
+        }
     }
 
     h1,
@@ -111,6 +123,16 @@ body {
     color: $color-blue;
     font-size: 1.1rem;
     font-weight: 700;
+    a {
+        color: inherit;
+        text-decoration: none;
+        transition: color 0.25s ease;
+
+        &:hover,
+        &:focus-visible {
+            color: $color-hover-blue;
+        }
+    }
 }
 
 @media (max-width: 900px) {

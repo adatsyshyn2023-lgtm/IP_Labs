@@ -1,4 +1,3 @@
-// Завдання 1: Матриця n*n з 1 та 0
 let n = Number(prompt("Завдання 1. Введіть розмір матриці n:"));
 
 for (let i = 0; i < n; i++) {
@@ -13,7 +12,6 @@ for (let i = 0; i < n; i++) {
     console.log(line);
 }
 
-// Завдання 2: Геометрична прогресія
 let a = Number(prompt("Завдання 2. Введіть перший елемент a:"));
 let r = Number(prompt("Введіть співвідношення r:"));
 let k = Number(prompt("Введіть кількість членів n:"));
@@ -32,7 +30,6 @@ for (let i = 0; i < k; i++) {
 console.log("Ряд: " + rowText);
 console.log("Сума S = " + sum);
 
-// Завдання 3: Калькулятор у while(true)
 while (true) {
     let op = prompt("Введіть операцію (+, -, *, /, %) або 'end' для виходу:");
     if (op === "end") {
