@@ -1,5 +1,6 @@
-console.log(a);
+console.log(a); // undefined
 var a = 10;
+
 
 let b = 20;
 
@@ -11,17 +12,18 @@ function testScope() {
         let y = 10;
         const z = 15;
     }
-    console.log(x);
+    console.log(x); // 5
+
 }
 testScope();
 
-console.log(5 + "5");
-console.log("5" - 2);
-console.log(true + false);
-console.log(null + 1);
-console.log(undefined + 1);
-console.log(0 == false);
-console.log(0 === false);
+console.log(5 + "5"); // "55"
+console.log("5" - 2); // 3
+console.log(true + false); // 1
+console.log(null + 1); // 1
+console.log(undefined + 1); // NaN
+console.log(0 == false); // true
+console.log(0 === false); // false
 
 const person = {
     name: "John",
@@ -34,6 +36,7 @@ console.log(person);
 Object.freeze(person);
 person.age = 50;
 console.log(person);
+// person = { name: "Alice", age: 25 }; // TypeError
 
 function checkType(value) {
     return typeof value;

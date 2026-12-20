@@ -16,6 +16,9 @@ const sqrt = (n) => Math.sqrt(n);
 console.log("Корінь з 16:", sqrt(16));
 
 function geometricProgression(n, a, r) {
+    if (n === 0) {
+        return 0;
+    }
     if (n === 1) {
         return a;
     }
@@ -32,9 +35,9 @@ const divideByTwo = createDivider(2);
 console.log("20 / 2 =", divideByTwo(20));
 
 function processSet(set, callback) {
-    for (let value of set) {
-        callback(value);
-    }
+    set.forEach(element => {
+        callback(element);
+    });
 }
 const numbersSet = new Set([5, 10, 15]);
 processSet(numbersSet, function(x) {
